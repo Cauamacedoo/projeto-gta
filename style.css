@@ -1,0 +1,90 @@
+*{
+    margin: 0; /* Remove as margens */
+    box-sizing: border-box; /* Facilita o controle do tamanho dos elementos */
+    font-family: "Bangers", system-ui; /* Define a fonte do projeto */
+}
+
+html{
+    height: 100%; /* Define a altura da página */
+}
+
+body{
+    background-image: url(img/background2.jpg); /* Coloca a imagem de fundo */
+    background-size: cover; /* Faz a imagem cobrir toda a tela */
+    background-position: center; /* Centraliza a imagem */
+
+}
+
+.nome{
+    color: #ff3cac;
+    font-size: 360px;
+    position: absolute; /* Permite posicionar o elemento livremente */
+    bottom: 500px;   /* Define a distância da parte de baixo */
+    text-align: center;  /* Centraliza o texto */
+    width: 100%;
+}
+
+.personagem{
+    position:absolute; 
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 700px;
+    margin: auto;  /* Centraliza o elemento automaticamente */
+
+}
+
+.textos{
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.etiqueta{
+    font-size: 26px;
+    color: #ffd319;
+}
+
+h1{
+    font-size: 72px;
+    color: #ffffff;
+}
+
+.texto-apoio{
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.menu{
+    position: absolute;
+    bottom: 40px;
+
+    display: flex;  /* Organiza os elementos um ao lado do outro */
+
+    justify-content: center;  /* Centraliza os elementos na horizontal */
+
+    align-items: center;  /* Alinha os elementos na vertical */
+
+    width: 100%;
+    gap: 20px; /* Espaço entre os elementos */
+
+}
+
+.avatar{
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;  /* Deixa a imagem redonda */
+
+    object-fit: cover;  /* Ajusta a imagem dentro do espaço */
+
+    object-position: top;  /* Ajusta a posição da imagem */
+
+    border: 2px solid #ffffff;
+}
+
+.voce{
+    background-color: #ffd319;
+    padding: 20px;
+    border-radius: 50%;
+}

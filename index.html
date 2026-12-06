@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Conecta o arquivo CSS ao HTML -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Importa fontes externas do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Kaushan+Script&display=swap" rel="stylesheet">
+
+    <title>Escolha seu personagem no GTA</title>
+</head>
+
+<body>
+    <p class="nome">LUCIA</p>
+
+    <img class="personagem" src="img/lucia.png" alt="imagem lucia">
+
+
+    <div class="textos">
+        <p class="etiqueta">Selecione o seu Personagem</p>
+        <h1>Não é só <br> um Jogo</h1>
+        <p class="texto-apoio">Escolha uma lenda de Dev City. Ou tire uma selfie e vire uma.</p>
+    </div>
+
+    <div class="menu">
+        
+        <!-- onclick = executa uma função quando clica na imagem -->
+        <img onclick="escolherPersonagem('Lucia', 'img/lucia.png', '#ff3cac' )" class="avatar" src="img/lucia.png" alt="lucia">
+        
+        <!-- onlcick = o que deve acontecer quando eu clico  -->
+        <img onclick="escolherPersonagem('Jason', 'img/jason.png', '#00b2c9' )" class="avatar" src="img/jason.png" alt="jason">
+        
+        
+        <img onclick="escolherPersonagem('Cj', 'img/cj.png', '#7ed37e' )" class = "avatar" src="img/cj.png" alt="cj">
+        
+        <!-- label = cria uma área que permite interagir com um campo, como abrir a seleção de fotos ao clicar -->
+        <label class="voce">📸
+
+            <!-- accept = define quais tipos de arquivos podem ser selecionados -->
+            <!-- image/* = aceita qualquer formato de imagem -->
+            <!-- hidden = deixa o campo de seleção escondido -->
+            <!-- onchange = executa uma ação quando o arquivo é selecionado -->
+            <!-- this = envia o próprio elemento input para a função -->
+            <input type="file" accept="image/*" hidden onchange="lerFoto(this)">
+        </label>
+
+    </div>
+</body>
+
+<!-- Conecta a inteligência artificial Puter ao projeto -->
+<script src="https://js.puter.com/v2/"></script>
+
+<!-- Faz a conexão do arquivo JavaScript (scripts.js) com o HTML -->
+<script src="scripts.js">
+
+
+</script>
+
+</html>
